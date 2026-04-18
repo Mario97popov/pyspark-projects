@@ -1,0 +1,43 @@
+# Virtual environment - не качваме библиотеки
+.venv/
+venv/
+env/
+
+# Python cache файлове - генерират се автоматично
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Данни - могат да са гигабайти
+data/
+*.csv
+*.parquet
+*.json
+
+# Логове
+logs/
+*.log
+
+# Spark checkpoint и warehouse
+spark-warehouse/
+checkpoint/
+metastore_db/
+derby.log
+
+# IDE настройки
+.vscode/
+.idea/
+
+# Операционна система
+.DS_Store
+Thumbs.db
+
+# Чувствителни данни - НИКОГА не качваме credentials
+.env
+*.key
+secrets/
+config/credentials.yaml
